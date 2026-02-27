@@ -1,0 +1,29 @@
+********************************************************************************
+*                                 Patient List                                 *
+********************************************************************************
+
+                    Patient ID:         5                   
+                    Name:               Susan Owens         
+                    Address:            1945 Sycamore Ln.   
+                    Age (full years):   65                  
+                    Height (inches):    63                  
+                    Weight (pounds):    140                 
+                    Gender:             F                   
+
+                    ******** Patient is not ambulatory ********
+
+
+                    Heart rate (bpm) readings:
+                    98 101 90 88 75 80 89 
+
+                               Patient statistics
+
+                    Number of bpm readings:       7         
+                    Average heart rate (bpm):     88.7143   
+                    Minimum heart rate (bpm):     75        
+                    Maximum heart rate (bpm):     101       
+
+
+********************************************************************************
+*                                End of Report                                 *
+********************************************************************************
